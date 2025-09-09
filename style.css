@@ -1,0 +1,157 @@
+/* Reset default styles */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+/* Body styles */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    line-height: 1.6;
+
+    transition: background-color 0.5s;
+
+}
+
+/* Navigation Bar */
+
+nav {
+
+    background-color: #333;
+
+    padding: 1rem;
+
+    position: fixed;
+
+    width: 100%;
+
+    top: 0;
+
+}
+
+nav ul {
+
+    list-style: none;
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+nav ul li {
+
+    margin: 0 1rem;
+
+}
+
+nav ul li a {
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
+
+nav ul li a:hover {
+
+    color: #ddd;
+
+}
+
+/* Hero Section */
+
+.hero {
+
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 2rem;
+
+    background-color: #f4f4f4;
+
+}
+
+.hero h1 {
+
+    font-size: 3rem;
+
+    margin-bottom: 1rem;
+
+}
+
+.hero p {
+
+    font-size: 1.2rem;
+
+    margin-bottom: 2rem;
+
+}
+
+.hero button {
+
+    padding: 0.8rem 1.5rem;
+
+    font-size: 1rem;
+
+    background-color: #333;
+
+    color: white;
+
+    border: none;
+
+    cursor: pointer;
+
+    border-radius: 5px;
+
+}
+
+.hero button:hover {
+
+    background-color: #555;
+
+}
+
+/* About and Contact Sections */
+
+#about, #contact {
+
+    padding: 4rem 2rem;
+
+    text-align: center;
+
+}
+
+#about h2, #contact h2 {
+
+    font-size: 2rem;
+
+    margin-bottom: 1rem;
+
+}
+
+#about p, #contact p {
+
+    font-size: 1.1rem;
+
+}
